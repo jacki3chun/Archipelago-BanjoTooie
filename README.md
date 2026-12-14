@@ -1,6 +1,33 @@
 # Archipelago Banjo-Tooie (US-Only) | 4.13.2
 Banjo Tooie for Archipelago 
 
+## About this fork
+
+This is a fork of [jjjj12212/Archipelago-BanjoTooie](https://github.com/jjjj12212/Archipelago-BanjoTooie)
+for [Banjo-Tooie: Recompiled](https://github.com/jacki3chun/BanjoTooieRecompiled), a PC port of the
+game that connects to Archipelago by itself, with no patched ROM, emulator or separate client. It
+keeps the original's logic, locations and items, and drops what the port doesn't handle yet.
+
+**Status: in development.** Everything below this section describes the original apworld, which
+uses a patched ROM and an emulator. Credit for it goes to the contributors listed at the end.
+
+## AI disclosure
+
+Our changes in this fork are made with generative AI. Most of their code and documentation is
+written by Claude, an AI model made by Anthropic, under the maintainer's direction, and is tested
+by playing them. The same applies to the Archipelago support in the
+[port fork](https://github.com/jacki3chun/BanjoTooieRecompiled). Commits written with AI carry a
+`Co-Authored-By: Claude` line.
+
+This is an independent project. It is not affiliated with or endorsed by the authors of the
+original apworld, or by the Archipelago, Banjo: Recompiled or N64 Recompiled teams. Some of those
+projects don't accept AI-generated contributions, and we respect that:
+
+- We don't intend to merge any of our code into the original projects, and we won't open pull
+  requests to them.
+- Please don't report problems with this fork to those teams. Open an issue
+  [here](https://github.com/jacki3chun/Archipelago-BanjoTooie/issues) instead.
+
 # Current Implementation
 ## Randomized Collectibles
 - Jiggies*
