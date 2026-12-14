@@ -28,6 +28,7 @@ from .Options import BanjoTooieOptions, EggsBehaviour, JamjarsSiloCosts, LogicTy
 from .Rules import BanjoTooieRules, BanjoTooieUniversalTrackerRules
 from .Names import itemName, locationName, regionName
 from .WorldOrder import randomize_world_progression
+from .PortSupport import check_port_options, exclude_port_locations
 from BaseClasses import CollectionState, ItemClassification, Location, MultiWorld, Tutorial, Item
 from worlds.AutoWorld import World, WebWorld
 from worlds.LauncherComponents import Component, icon_paths, components, Type, launch_subprocess
@@ -557,8 +558,11 @@ class BanjoTooieWorld(World):
         create_regions(self)
         connect_regions(self)
         self.pre_fill_me()
+        exclude_port_locations(self)
 
     def generate_early(self) -> None:
+        if not hasattr(self.multiworld, "generation_is_fake"):
+            check_port_options(self)
         re_gen_passthrough = getattr(self.multiworld, "re_gen_passthrough", {})
         if re_gen_passthrough and self.game in re_gen_passthrough:
             # Universal Tracker trickery
