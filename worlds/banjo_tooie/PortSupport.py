@@ -22,7 +22,6 @@ if TYPE_CHECKING:
 
 # (option, values the port supports, why the others aren't)
 _SUPPORTED_VALUES = (
-    ("signpost_hints", {0}, "hint text on signposts isn't shown yet"),
     ("extra_cheats", {0}, "the extra cheats aren't in the port yet"),
 )
 
