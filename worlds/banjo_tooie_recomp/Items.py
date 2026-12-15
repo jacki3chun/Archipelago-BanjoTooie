@@ -5,7 +5,7 @@ from .Names import itemName, locationName
 
 class BanjoTooieItem(Item):
     # 1230924 (Beans) but beware of level access keys that are way higher!
-    game: str = "Banjo-Tooie"
+    game: str = "Banjo-Tooie Recompiled"
 
 
 class ItemData(NamedTuple):

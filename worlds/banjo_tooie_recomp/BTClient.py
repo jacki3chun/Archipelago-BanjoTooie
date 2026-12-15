@@ -212,7 +212,7 @@ def patch_rom(rom_path: str, dst_path: str, patch_path: str):
 
 async def patch_and_run(show_path: bool):
   global program
-  game_name = "Banjo-Tooie"
+  game_name = "Banjo-Tooie Recompiled"
   patch_path = bt_options.get("patch_path", "")
   patch_name = f"{game_name} AP {version}.z64"
   if patch_path and os.access(patch_path, os.W_OK):
@@ -401,7 +401,7 @@ class BanjoTooieContext(CommonContext):
 
     def __init__(self, server_address: str | None, password: str | None):
         super().__init__(server_address, password)
-        self.game = "Banjo-Tooie"
+        self.game = "Banjo-Tooie Recompiled"
         self.n64_streams: tuple[asyncio.StreamReader, asyncio.StreamWriter] | None = None
         self.n64_sync_task = None
         self.n64_status = CONNECTION_INITIAL_STATUS

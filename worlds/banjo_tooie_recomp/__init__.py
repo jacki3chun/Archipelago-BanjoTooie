@@ -39,9 +39,9 @@ def run_client():
     launch_subprocess(main)
 
 
-components.append(Component("Banjo-Tooie Client", func=run_client, component_type=Type.CLIENT,
-                            icon='Jinjo Icon'))
-icon_paths['Jinjo Icon'] = "ap:worlds.banjo_tooie/assets/icon.png"
+# This fork is played on the PC port, which connects by itself: the original
+# BizHawk client (for the patched ROM) isn't offered in the launcher.
+icon_paths['Jinjo Icon'] = "ap:worlds.banjo_tooie_recomp/assets/icon.png"
 
 class BanjoTooieSettings(settings.Group):
     class RomPath(settings.OptionalUserFilePath):
@@ -96,10 +96,10 @@ class BanjoTooieWorld(World):
     increased focus on puzzle-solving over the worlds of Banjo-Kazooie.
     """
 
-    game = "Banjo-Tooie"
+    game = "Banjo-Tooie Recompiled"
     options: BanjoTooieOptions
     settings: typing.ClassVar[BanjoTooieSettings]
-    settings_key = "banjo_tooie_options"
+    settings_key = "banjo_tooie_recomp_options"
     web = BanjoTooieWeb()
     topology_present = True
     item_name_to_id = {name: data.btid for name, data in all_item_table.items() if data.btid is not None}

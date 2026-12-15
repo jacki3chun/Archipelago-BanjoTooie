@@ -4,7 +4,7 @@ from .Names import locationName
 
 
 class BanjoTooieLocation(Location):
-    game: str = "Banjo-Tooie"
+    game: str = "Banjo-Tooie Recompiled"
 
 
 class LocationData(typing.NamedTuple):

@@ -1,4 +1,4 @@
-from worlds.banjo_tooie.Names import itemName, locationName
+from worlds.banjo_tooie_recomp.Names import itemName, locationName
 from ..Options import KingJingalingHasJiggy, RandomizeJinjos, SkipKlungo, WorldRequirements
 from .test_logic import EasyTricksLogic, GlitchesLogic, HardTricksLogic, IntendedLogic
 from . import BanjoTooieTestBase

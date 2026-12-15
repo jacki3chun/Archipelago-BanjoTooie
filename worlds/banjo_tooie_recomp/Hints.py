@@ -322,7 +322,7 @@ def generate_suggestion_hint(world: "BanjoTooieWorld", hint_datas: List[HintData
     non_tooie_player_names = [
         world.player_name
         for world in world.multiworld.worlds.values()
-        if world.game != "Banjo-Tooie"
+        if world.game != "Banjo-Tooie Recompiled"
     ]
     if not non_tooie_player_names:
         return

@@ -3,5 +3,5 @@ from .. import BanjoTooieWorld
 
 
 class BanjoTooieTestBase(WorldTestBase):
-    game = "Banjo-Tooie"
+    game = "Banjo-Tooie Recompiled"
     world: BanjoTooieWorld
