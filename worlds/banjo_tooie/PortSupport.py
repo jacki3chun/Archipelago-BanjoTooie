@@ -26,9 +26,8 @@ _SUPPORTED_VALUES = (
     ("randomize_world_entrance_loading_zones", {0}, "loading zones can't be changed yet"),
     ("randomize_boss_loading_zones", {0}, "loading zones can't be changed yet"),
     ("jamjars_silo_costs", {0}, "silo costs can't be changed yet"),
-    ("backdoors", {0}, "the backdoors can't be opened yet"),
-    ("open_gi_frontdoor", {0}, "Grunty Industries' front door can't be opened yet"),
-    ("skip_klungo", {0}, "Klungo can't be skipped yet"),
+    ("signpost_hints", {0}, "hint text on signposts isn't shown yet"),
+    ("extra_cheats", {0}, "the extra cheats aren't in the port yet"),
 )
 
 # Locations in every seed that the port can't detect yet.
