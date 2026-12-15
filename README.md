@@ -6,10 +6,21 @@ Banjo Tooie for Archipelago
 This is a fork of [jjjj12212/Archipelago-BanjoTooie](https://github.com/jjjj12212/Archipelago-BanjoTooie)
 for [Banjo-Tooie: Recompiled](https://github.com/jacki3chun/BanjoTooieRecompiled), a PC port of the
 game that connects to Archipelago by itself, with no patched ROM, emulator or separate client. It
-keeps the original's logic, locations and items, and drops what the port doesn't handle yet.
+keeps the original's logic, locations and items, and refuses at generation what the port doesn't
+handle yet (with the reason).
 
-**Status: in development.** Everything below this section describes the original apworld, which
-uses a patched ROM and an emulator. Credit for it goes to the contributors listed at the end.
+Its game is **"Banjo-Tooie Recompiled"**, in `worlds/banjo_tooie_recomp`
+(`banjo_tooie_recomp.apworld`): separate from the original "Banjo-Tooie", so both can be installed,
+and a seed made for one can't be played with the other. Yamls say `game: Banjo-Tooie Recompiled`.
+
+**Status: release candidate (0.1.0).** How to play is in the
+[port's README](https://github.com/jacki3chun/BanjoTooieRecompiled#playing-with-archipelago); the
+apworld is attached to the port's releases. Not yet supported: `extra_cheats`, and traps other than
+Golden Egg traps.
+
+Everything below this section describes the original apworld, which uses a patched ROM and an
+emulator; its BizHawk client isn't offered in the launcher here. Credit for it goes to the
+contributors listed at the end.
 
 ## AI disclosure
 
