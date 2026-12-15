@@ -27,11 +27,7 @@ _SUPPORTED_VALUES = (
 )
 
 # Locations in every seed that the port can't detect yet.
-_UNDETECTED_LOCATIONS = (
-    locationName.SKIVWQ, locationName.SKIVF1, locationName.SKIVF2,
-    locationName.SKIVF3, locationName.SKIVF5, locationName.SKIVOU,
-    locationName.SCRAT,
-)
+_UNDETECTED_LOCATIONS: tuple = ()
 
 
 def check_port_options(world: "BanjoTooieWorld") -> None:
