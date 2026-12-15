@@ -24,7 +24,6 @@ if TYPE_CHECKING:
 _SUPPORTED_VALUES = (
     ("nestsanity", {0}, "nests aren't detected yet"),
     ("randomize_signposts", {0}, "signposts aren't detected yet"),
-    ("randomize_stations", {0}, "train switches aren't detected yet"),
     ("randomize_chuffy", {0}, "Chuffy isn't handled yet"),
     ("randomize_stop_n_swap", {0}, "Stop 'n' Swop isn't handled yet"),
     ("randomize_dino_roar", {0}, "the Baby T-Rex roar isn't detected yet"),
