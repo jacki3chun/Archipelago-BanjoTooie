@@ -36,6 +36,13 @@ def check_port_options(world: "BanjoTooieWorld") -> None:
         option = getattr(world.options, option_name)
         if option.value not in supported:
             problems.append(f"{option_name}: {option.current_key} ({why})")
+    # Traps: only the Golden Egg Nest has its effect in the port so far.
+    if world.options.max_traps.value > 0:
+        for option_name in ("trip_trap_weight", "slip_trap_weight", "transform_trap_weight",
+                            "squish_trap_weight", "tip_trap_weight"):
+            option = getattr(world.options, option_name)
+            if option.value > 0:
+                problems.append(f"{option_name}: {option.value} (only Golden Egg Nest traps work so far)")
     if problems:
         raise OptionError(
             f"{world.player_name}: these options aren't supported by the Banjo-Tooie PC port yet: "
