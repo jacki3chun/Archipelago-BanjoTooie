@@ -32,7 +32,6 @@ _SUPPORTED_VALUES = (
     ("backdoors", {0}, "the backdoors can't be opened yet"),
     ("open_gi_frontdoor", {0}, "Grunty Industries' front door can't be opened yet"),
     ("skip_klungo", {0}, "Klungo can't be skipped yet"),
-    ("egg_behaviour", {0, 2}, "only Blue Eggs at the start, or progressive eggs, are supported"),
 )
 
 # Locations in every seed that the port can't detect yet.
