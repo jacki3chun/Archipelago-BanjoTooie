@@ -25,7 +25,6 @@ _SUPPORTED_VALUES = (
     ("randomize_worlds", {0}, "the world order can't be changed yet"),
     ("randomize_world_entrance_loading_zones", {0}, "loading zones can't be changed yet"),
     ("randomize_boss_loading_zones", {0}, "loading zones can't be changed yet"),
-    ("jamjars_silo_costs", {0}, "silo costs can't be changed yet"),
     ("signpost_hints", {0}, "hint text on signposts isn't shown yet"),
     ("extra_cheats", {0}, "the extra cheats aren't in the port yet"),
 )
