@@ -24,7 +24,6 @@ if TYPE_CHECKING:
 _SUPPORTED_VALUES = (
     ("nestsanity", {0}, "nests aren't detected yet"),
     ("randomize_signposts", {0}, "signposts aren't detected yet"),
-    ("randomize_chuffy", {0}, "Chuffy isn't handled yet"),
     ("randomize_dino_roar", {0}, "the Baby T-Rex roar isn't detected yet"),
     ("randomize_worlds", {0}, "the world order can't be changed yet"),
     ("randomize_world_entrance_loading_zones", {0}, "loading zones can't be changed yet"),
